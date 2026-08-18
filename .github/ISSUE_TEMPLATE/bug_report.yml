@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a reproducible AirTheremin problem
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Tell us what you expected and what happened instead.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Browser and device
+      placeholder: Chrome 151, Windows 11, laptop webcam
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open the app\n2. Start the camera\n3. ..."
+    validations:
+      required: true
